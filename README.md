@@ -104,12 +104,14 @@ Track vehicle movements over time for advanced road safety analytics.
 
 Deploy results to a dashboard to visualize traffic violations and logged license plates.
 
+---
 
 📚 Background - What Is ANPR?
 
 Automatic Number Plate Recognition (ANPR) is a technology that uses computer vision and OCR to automatically read vehicle registration plates from images or video. It is widely used for law enforcement, toll systems, and traffic monitoring.
 
 
+---
 📫 Contact
 
 Created by Sadvikha - feel free to reach out for questions, collaborations, or improvements!
