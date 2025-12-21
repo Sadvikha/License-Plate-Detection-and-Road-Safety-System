@@ -73,3 +73,46 @@ This notebook is fully runnable and documented so you can follow each step inter
 ---
 
 ## 🚀 Getting Started
+
+### 🧾 Prerequisites
+
+To run the notebook on your local machine, make sure you have:
+
+- Python 3.7 or later
+- Jupyter Notebook
+- A compatible environment for computer vision libraries (e.g., OpenCV, PyTesseract or similar OCR)
+
+---
+
+🛠 Future Enhancements
+
+This project provides a solid base that you can expand in multiple directions:
+
+🔹 Add Real-Time Video Support
+
+Use webcam or traffic camera feed to detect and recognize plates continuously.
+
+🔹 Use Deep Learning Models
+
+Replace basic methods with YOLOv8, SSD, or other modern object detectors for higher accuracy. 
+GitHub
+
+🔹 Integrate Tracking
+
+Track vehicle movements over time for advanced road safety analytics.
+
+🔹 Build a Web Dashboard
+
+Deploy results to a dashboard to visualize traffic violations and logged license plates.
+
+
+📚 Background - What Is ANPR?
+
+Automatic Number Plate Recognition (ANPR) is a technology that uses computer vision and OCR to automatically read vehicle registration plates from images or video. It is widely used for law enforcement, toll systems, and traffic monitoring.
+
+
+📫 Contact
+
+Created by Sadvikha - feel free to reach out for questions, collaborations, or improvements!
+
+GitHub: https://github.com/Sadvikha
