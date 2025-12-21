@@ -26,7 +26,7 @@ ANPR systems have many real-world road safety uses, such as:
 - **Monitoring and logging traffic flow**.
 - **Automated tolling or parking management**.
 
-Automating license plate capture and recognition helps reduce human error, speeds up enforcement, and contributes to smarter transportation systems. :contentReference[oaicite:1]{index=1}
+Automating license plate capture and recognition helps reduce human error, speeds up enforcement, and contributes to smarter transportation systems. 
 
 ---
 
