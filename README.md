@@ -14,7 +14,6 @@ Automatic Number Plate Recognition (ANPR) systems help vehicles and traffic mana
 - Reads the alphanumeric characters using OCR.
 - Includes preprocessing to reduce noise and improve detection quality.
   
-➡️ Achieved **96.6% accuracy in license plate recognition** using OCR and deep learning. :contentReference[oaicite:0]{index=0}
 
 ---
 
