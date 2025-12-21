@@ -1,6 +1,6 @@
 # License Plate Detection and Road Safety System
 
-![License Plate Detection](assets/banner.png)
+![License Plate Detection](banner.jpg)
 
 ## 🚗 Project Overview
 
@@ -53,11 +53,11 @@ The system follows a typical **ANPR pipeline**:
 ---
 
 ## 📁 Repository Contents
-├── License_Plate_Detection.ipynb # Main detection workflow
-├── assets/ # Optional images, diagrams
-├── README.md # This file
-├── requirements.txt # Python dependencies
-└── LICENSE # Project license
+- ├── License_Plate_Detection.ipynb # Main detection workflow
+- ├── assets/ # Optional images, diagrams
+- ├── README.md # This file
+- ├── requirements.txt # Python dependencies
+- └── LICENSE # Project license
 
 
 ---
