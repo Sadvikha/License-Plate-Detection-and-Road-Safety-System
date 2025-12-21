@@ -79,7 +79,7 @@ To run the notebook on your local machine, make sure you have:
 
 - Python 3.7 or later
 - Jupyter Notebook
-- A compatible environment for computer vision libraries (e.g., OpenCV, PyTesseract or similar OCR)
+- A compatible environment for computer vision libraries (e.g., OpenCV, PyTorch or similar OCR)
 
 ---
 
